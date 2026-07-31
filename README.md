@@ -1,37 +1,83 @@
-# AI古菌主理人 · gauss1777
+# AI Archaea · gauss1777
 
-<div align="center">
-  <h2>古菌研究知识传播 · 中文科研工作流 · AI 辅助内容生产</h2>
-  <p>把古菌研究和 AI 工作流整理成可持续更新、可核验、可复用的知识体系。</p>
-</div>
+[English](#english) · [中文](#中文)
 
-## 研究与实践方向
+## English
 
-- 🔭 古菌分类演化、极端环境微生物生态与代谢机制
-- 🌱 AI 辅助文献检索、阅读、归档与研究情报整理
-- 🧰 Python、脚本化资料处理、Git 与 GitHub 自动化
-- ✍️ 中文科研传播、方法沉淀与公众号内容生产
-- 📫 协作建议：欢迎在公开 Issue 中推荐已发表资料，或提出一般性建议
+### Overview
 
-## 近期公开成果
+I curate **AI Archaea**, an independent initiative connecting archaeal research, literature intelligence, reproducible AI-assisted workflows, and bilingual science communication.
 
-- [AI古菌主理人网站](https://gauss1777.github.io/)
+This repository serves as an extended home and project index for [gauss1777](https://github.com/gauss1777). The primary public website is [gauss1777.github.io](https://gauss1777.github.io/).
 
-## 工作方式
+### Research and Practice
 
-- 每次更新尽量保留来源、版本与时间戳
-- 先定义问题，再给出可执行动作
-- AI 用于提高检索和整理效率，不替代人工核验
-- 兼顾科研内容的准确性、可读性与长期维护
+- Archaeal diversity, taxonomy, evolution, ecology, and metabolism
+- Microbial life in marine, sedimentary, soil, and extreme environments
+- AI-assisted literature retrieval, reading, organization, and evidence tracking
+- Python, script-based information processing, Git, and GitHub workflows
+- Chinese science communication and reusable research methods
 
-## 最新动态
+### Public Projects
 
-- 2026-07-25：发布 AI古菌主理人网站与 GitHub Profile
+- [AI Archaea Website](https://gauss1777.github.io/) — concise English home and project directory
+- [About the Curator](https://gauss1777.github.io/about.html) — English research interests, projects, methods, and contact
+- [AI古菌中文科普](https://gauss1777.github.io/science-zh.html) — Chinese research maps, literature intelligence, and science outreach
+
+### Working Principles
+
+- Define the research question before selecting a tool.
+- Preserve sources, identifiers, retrieval dates, versions, parameters, and uncertainty.
+- Prefer scripts and reviewable intermediate outputs when reproducibility matters.
+- Use AI to accelerate retrieval, organization, and exploration, not to replace domain judgment.
+- Balance scientific accuracy, readability, transparency, and long-term maintenance.
+
+### Collaboration and Contact
+
+Please use public issues for published sources and general suggestions. [Open a website issue](https://github.com/gauss1777/gauss1777.github.io/issues/new).
+
+### Repository Status
+
+- **2026-08-01:** Reorganized the AI Archaea website into a concise English landing page, a full English curator page, and a dedicated Chinese science outreach page.
+- **2026-08-01:** Updated this repository as a bilingual extended home, with English content first and the corresponding Chinese translation second.
 
 ---
 
-<div align="center">
-  <a href="https://github.com/gauss1777">
-    <img src="https://github-readme-stats.vercel.app/api?username=gauss1777&show_icons=true&hide_title=true&theme=default" alt="gauss1777 GitHub Stats" />
-  </a>
-</div>
+## 中文
+
+### 项目简介
+
+我维护 **AI古菌**，这是一个独立项目，连接古菌研究、文献情报、可复现的 AI 辅助科研工作流与双语科学传播。
+
+本仓库是 [gauss1777](https://github.com/gauss1777) 的扩展主页与项目索引。主要公开网站为 [gauss1777.github.io](https://gauss1777.github.io/)。
+
+### 研究与实践方向
+
+- 古菌多样性、分类、演化、生态与代谢
+- 海洋、沉积物、土壤和极端环境中的微生物生命
+- AI 辅助文献检索、阅读、归档与证据追踪
+- Python、脚本化信息处理、Git 与 GitHub 工作流
+- 中文科学传播与可复用的科研方法
+
+### 公开项目
+
+- [AI古菌网站](https://gauss1777.github.io/) — 精简的全英文首页与项目目录
+- [主理人介绍](https://gauss1777.github.io/about.html) — 英文研究兴趣、项目、方法与联系方式
+- [AI古菌中文科普](https://gauss1777.github.io/science-zh.html) — 中文研究地图、文献情报与科学传播
+
+### 工作原则
+
+- 先定义研究问题，再选择工具。
+- 保留来源、标识符、检索日期、版本、参数与不确定性。
+- 在需要复现时，优先使用脚本并保存可核查的中间结果。
+- AI 用于加速检索、整理和探索，不替代领域判断。
+- 兼顾科学准确性、可读性、透明度与长期维护。
+
+### 协作与联系
+
+欢迎在公开的 GitHub Issue 中推荐已发表的资料，或提出一般性建议。[打开议题页面](https://github.com/gauss1777/gauss1777.github.io/issues/new)。
+
+### 仓库动态
+
+- **2026-08-01：** 将 AI古菌网站重组为精简的全英文首页、完整的英文主理人页面与独立的中文科普页。
+- **2026-08-01：** 将本仓库更新为双语扩展主页，英文内容在前，对应的中文翻译在后。
