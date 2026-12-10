@@ -24,7 +24,7 @@ This repository serves as an extended home and project index for [gauss1777](htt
 - [About the Curator](https://gauss1777.github.io/about.html) — research interests, methods, and contact information in English
 - [AI古菌中文科普](https://gauss1777.github.io/science-zh.html) — Chinese research maps, literature intelligence, and science outreach
 - [Archaea in the Public Eye: The Story Continues](https://gauss1777.github.io/archaea-public-eye/) — the ICGOA 2026 poster, historical images, and sources in poster order or by year
-- [Archaeal resources](https://gauss1777.github.io/archaea-resources/) — find original papers, outreach materials, and archaeal research communities
+- [Archaeal knowledge index](https://gauss1777.github.io/archaea-resources/en/) — search in English or Chinese for databases, original papers, outreach materials and image credits
 
 ### Working Principles
 
@@ -67,7 +67,7 @@ Please use public issues for published sources and general suggestions. [Website
 - [主理人介绍（英文）](https://gauss1777.github.io/about.html) — 研究兴趣、方法与联系方式
 - [AI古菌中文科普](https://gauss1777.github.io/science-zh.html) — 中文研究地图、文献情报与科学传播
 - [古菌进入公众视野：故事仍在继续](https://gauss1777.github.io/archaea-public-eye/) — 查看 ICGOA 2026 海报、历史图像与出处，可按海报顺序或年份阅读
-- [古菌学资源目录](https://gauss1777.github.io/archaea-resources/) — 查找原始论文、科普材料和古菌学术社群
+- [古菌学双语知识索引](https://gauss1777.github.io/archaea-resources/) — 用中文或英文查数据库、原始论文、科普材料和图像出处
 
 ### 工作原则
 
